@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "byline": "^5.0.0",
+    "node-fetch": "^3.2.3",
+    "puppeteer": "^13.5.1",
+    "qrcode-base64": "^1.0.1",
+    "tiktok-scraper": "^1.4.36",
+    "whatsapp-web.js": "file:../../../../opensource/whatsapp-web.js"
+  }
+}
